@@ -1,0 +1,4 @@
+interface:
+  display_name: "PTRade Strategy API"
+  short_description: "Follow PTRade API rules for strategy development"
+  default_prompt: "Use $ptrade-strategy-api to develop a PTRade Python strategy that follows the official API conventions."
